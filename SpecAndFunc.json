@@ -1,0 +1,2299 @@
+{
+    "_comment": "4TextureBlocks/6TextureBlocks 按默认方块模型的 North/East/South/West/Top/Bottom 面绑定贴图；渲染器结合 facing/axis 状态选取当前可见面。DoorsTexture 绑定门的上下半贴图；BedsTexture 显式绑定床头、床尾端面及东西向侧面贴图，不旋转贴图。RenderStyle 决定方块绘制方式。",
+    "MinecraftVersion": "26.3 Java Edition",
+    "SpecialModel": {
+        "BlockHas4DifferentTexture": [
+            "bee_nest",
+            "beehive",
+            "big_dripleaf",
+            "blast_furnace",
+            "calibrated_sculk_sensor",
+            "cartography_table",
+            "carved_pumpkin",
+            "crafting_table",
+            "fletching_table",
+            "furnace",
+            "jack_o_lantern",
+            "loom",
+            "smithing_table",
+            "smoker",
+            "sniffer_egg",
+            "vault"
+        ],
+        "4TextureBlocks": {
+            "bee_nest": {
+                "North": "minecraft:bee_nest_front",
+                "West": "minecraft:bee_nest_side",
+                "South": "minecraft:bee_nest_side",
+                "East": "minecraft:bee_nest_side"
+            },
+            "beehive": {
+                "North": "minecraft:beehive_front",
+                "West": "minecraft:beehive_side",
+                "South": "minecraft:beehive_side",
+                "East": "minecraft:beehive_side"
+            },
+            "big_dripleaf": {
+                "North": "minecraft:big_dripleaf_tip",
+                "West": "minecraft:big_dripleaf_side",
+                "South": "minecraft:big_dripleaf_tip",
+                "East": "minecraft:big_dripleaf_side"
+            },
+            "blast_furnace": {
+                "North": "minecraft:blast_furnace_front",
+                "West": "minecraft:blast_furnace_side",
+                "South": "minecraft:blast_furnace_side",
+                "East": "minecraft:blast_furnace_side"
+            },
+            "calibrated_sculk_sensor": {
+                "North": "minecraft:sculk_sensor_side",
+                "West": "minecraft:sculk_sensor_side",
+                "South": "minecraft:calibrated_sculk_sensor_input_side",
+                "East": "minecraft:sculk_sensor_side"
+            },
+            "cartography_table": {
+                "North": "minecraft:cartography_table_side3",
+                "West": "minecraft:cartography_table_side2",
+                "South": "minecraft:cartography_table_side1",
+                "East": "minecraft:cartography_table_side3"
+            },
+            "carved_pumpkin": {
+                "North": "minecraft:carved_pumpkin",
+                "West": "minecraft:pumpkin_side",
+                "South": "minecraft:pumpkin_side",
+                "East": "minecraft:pumpkin_side"
+            },
+            "crafting_table": {
+                "North": "minecraft:crafting_table_front",
+                "West": "minecraft:crafting_table_front",
+                "South": "minecraft:crafting_table_side",
+                "East": "minecraft:crafting_table_side"
+            },
+            "fletching_table": {
+                "North": "minecraft:fletching_table_front",
+                "West": "minecraft:fletching_table_side",
+                "South": "minecraft:fletching_table_front",
+                "East": "minecraft:fletching_table_side"
+            },
+            "furnace": {
+                "North": "minecraft:furnace_front",
+                "West": "minecraft:furnace_side",
+                "South": "minecraft:furnace_side",
+                "East": "minecraft:furnace_side"
+            },
+            "jack_o_lantern": {
+                "North": "minecraft:jack_o_lantern",
+                "West": "minecraft:pumpkin_side",
+                "South": "minecraft:pumpkin_side",
+                "East": "minecraft:pumpkin_side"
+            },
+            "loom": {
+                "North": "minecraft:loom_front",
+                "West": "minecraft:loom_side",
+                "South": "minecraft:loom_side",
+                "East": "minecraft:loom_side"
+            },
+            "smithing_table": {
+                "North": "minecraft:smithing_table_front",
+                "West": "minecraft:smithing_table_side",
+                "South": "minecraft:smithing_table_front",
+                "East": "minecraft:smithing_table_side"
+            },
+            "smoker": {
+                "North": "minecraft:smoker_front",
+                "West": "minecraft:smoker_side",
+                "South": "minecraft:smoker_side",
+                "East": "minecraft:smoker_side"
+            },
+            "sniffer_egg": {
+                "North": "minecraft:sniffer_egg_not_cracked_north",
+                "West": "minecraft:sniffer_egg_not_cracked_west",
+                "South": "minecraft:sniffer_egg_not_cracked_south",
+                "East": "minecraft:sniffer_egg_not_cracked_east"
+            },
+            "vault": {
+                "North": "minecraft:vault_front_off",
+                "West": "minecraft:vault_side_off",
+                "South": "minecraft:vault_side_off",
+                "East": "minecraft:vault_side_off"
+            }
+        },
+        "BlockHas6DifferentTexture": [
+            "acacia_log",
+            "bamboo_block",
+            "barrel",
+            "basalt",
+            "birch_log",
+            "bone_block",
+            "chain_command_block",
+            "cherry_log",
+            "crafter",
+            "command_block",
+            "creaking_heart",
+            "crimson_stem",
+            "dark_oak_log",
+            "deepslate",
+            "dispenser",
+            "dropper",
+            "hay_block",
+            "hopper",
+            "jigsaw",
+            "jungle_log",
+            "mangrove_log",
+            "muddy_mangrove_roots",
+            "oak_log",
+            "observer",
+            "ochre_froglight",
+            "pale_oak_log",
+            "pearlescent_froglight",
+            "piston",
+            "polished_basalt",
+            "poplar_log",
+            "purpur_pillar",
+            "quartz_pillar",
+            "repeating_command_block",
+            "spruce_log",
+            "stripped_acacia_log",
+            "stripped_bamboo_block",
+            "stripped_birch_log",
+            "stripped_cherry_log",
+            "stripped_crimson_stem",
+            "stripped_dark_oak_log",
+            "stripped_jungle_log",
+            "stripped_mangrove_log",
+            "stripped_oak_log",
+            "stripped_pale_oak_log",
+            "stripped_poplar_log",
+            "stripped_spruce_log",
+            "stripped_warped_stem",
+            "verdant_froglight",
+            "warped_stem"
+        ],
+        "TextureAxisBlocks": [
+            "acacia_log",
+            "bamboo_block",
+            "basalt",
+            "birch_log",
+            "bone_block",
+            "cherry_log",
+            "creaking_heart",
+            "crimson_stem",
+            "dark_oak_log",
+            "deepslate",
+            "hay_block",
+            "jungle_log",
+            "mangrove_log",
+            "muddy_mangrove_roots",
+            "oak_log",
+            "ochre_froglight",
+            "pale_oak_log",
+            "pearlescent_froglight",
+            "polished_basalt",
+            "poplar_log",
+            "purpur_pillar",
+            "quartz_pillar",
+            "spruce_log",
+            "stripped_acacia_log",
+            "stripped_bamboo_block",
+            "stripped_birch_log",
+            "stripped_cherry_log",
+            "stripped_crimson_stem",
+            "stripped_dark_oak_log",
+            "stripped_jungle_log",
+            "stripped_mangrove_log",
+            "stripped_oak_log",
+            "stripped_pale_oak_log",
+            "stripped_poplar_log",
+            "stripped_spruce_log",
+            "stripped_warped_stem",
+            "verdant_froglight",
+            "warped_stem"
+        ],
+        "6TextureBlocks": {
+            "acacia_log": {
+                "North": "minecraft:acacia_log",
+                "West": "minecraft:acacia_log",
+                "South": "minecraft:acacia_log",
+                "East": "minecraft:acacia_log",
+                "Top": "minecraft:acacia_log_top",
+                "Bottom": "minecraft:acacia_log_top"
+            },
+            "bamboo_block": {
+                "North": "minecraft:bamboo_block",
+                "West": "minecraft:bamboo_block",
+                "South": "minecraft:bamboo_block",
+                "East": "minecraft:bamboo_block",
+                "Top": "minecraft:bamboo_block_top",
+                "Bottom": "minecraft:bamboo_block_top"
+            },
+            "barrel": {
+                "North": "minecraft:barrel_top",
+                "West": "minecraft:barrel_side",
+                "South": "minecraft:barrel_bottom",
+                "East": "minecraft:barrel_side",
+                "Top": "minecraft:barrel_side",
+                "Bottom": "minecraft:barrel_side"
+            },
+            "basalt": {
+                "North": "minecraft:basalt_side",
+                "West": "minecraft:basalt_side",
+                "South": "minecraft:basalt_side",
+                "East": "minecraft:basalt_side",
+                "Top": "minecraft:basalt_top",
+                "Bottom": "minecraft:basalt_top"
+            },
+            "birch_log": {
+                "North": "minecraft:birch_log",
+                "West": "minecraft:birch_log",
+                "South": "minecraft:birch_log",
+                "East": "minecraft:birch_log",
+                "Top": "minecraft:birch_log_top",
+                "Bottom": "minecraft:birch_log_top"
+            },
+            "bone_block": {
+                "North": "minecraft:bone_block_side",
+                "West": "minecraft:bone_block_side",
+                "South": "minecraft:bone_block_side",
+                "East": "minecraft:bone_block_side",
+                "Top": "minecraft:bone_block_top",
+                "Bottom": "minecraft:bone_block_top"
+            },
+            "chain_command_block": {
+                "North": "minecraft:chain_command_block_front",
+                "West": "minecraft:chain_command_block_side",
+                "South": "minecraft:chain_command_block_back",
+                "East": "minecraft:chain_command_block_side",
+                "Top": "minecraft:chain_command_block_side",
+                "Bottom": "minecraft:chain_command_block_side"
+            },
+            "cherry_log": {
+                "North": "minecraft:cherry_log",
+                "West": "minecraft:cherry_log",
+                "South": "minecraft:cherry_log",
+                "East": "minecraft:cherry_log",
+                "Top": "minecraft:cherry_log_top",
+                "Bottom": "minecraft:cherry_log_top"
+            },
+            "crafter": {
+                "North": "minecraft:crafter_north",
+                "West": "minecraft:crafter_west",
+                "South": "minecraft:crafter_south",
+                "East": "minecraft:crafter_east",
+                "Top": "minecraft:crafter_top",
+                "Bottom": "minecraft:crafter_bottom"
+            },
+            "command_block": {
+                "North": "minecraft:command_block_front",
+                "West": "minecraft:command_block_side",
+                "South": "minecraft:command_block_back",
+                "East": "minecraft:command_block_side",
+                "Top": "minecraft:command_block_side",
+                "Bottom": "minecraft:command_block_side"
+            },
+            "creaking_heart": {
+                "North": "minecraft:creaking_heart_awake",
+                "West": "minecraft:creaking_heart_top_awake",
+                "South": "minecraft:creaking_heart_awake",
+                "East": "minecraft:creaking_heart_top_awake",
+                "Top": "minecraft:creaking_heart_awake",
+                "Bottom": "minecraft:creaking_heart_awake"
+            },
+            "crimson_stem": {
+                "North": "minecraft:crimson_stem",
+                "West": "minecraft:crimson_stem",
+                "South": "minecraft:crimson_stem",
+                "East": "minecraft:crimson_stem",
+                "Top": "minecraft:crimson_stem_top",
+                "Bottom": "minecraft:crimson_stem_top"
+            },
+            "dark_oak_log": {
+                "North": "minecraft:dark_oak_log",
+                "West": "minecraft:dark_oak_log",
+                "South": "minecraft:dark_oak_log",
+                "East": "minecraft:dark_oak_log",
+                "Top": "minecraft:dark_oak_log_top",
+                "Bottom": "minecraft:dark_oak_log_top"
+            },
+            "deepslate": {
+                "North": "minecraft:deepslate",
+                "West": "minecraft:deepslate",
+                "South": "minecraft:deepslate",
+                "East": "minecraft:deepslate",
+                "Top": "minecraft:deepslate_top",
+                "Bottom": "minecraft:deepslate_top"
+            },
+            "dispenser": {
+                "North": "minecraft:dispenser_front",
+                "West": "minecraft:furnace_side",
+                "South": "minecraft:furnace_side",
+                "East": "minecraft:furnace_side",
+                "Top": "minecraft:furnace_top",
+                "Bottom": "minecraft:furnace_top"
+            },
+            "dropper": {
+                "North": "minecraft:dropper_front",
+                "West": "minecraft:furnace_side",
+                "South": "minecraft:furnace_side",
+                "East": "minecraft:furnace_side",
+                "Top": "minecraft:furnace_top",
+                "Bottom": "minecraft:furnace_top"
+            },
+            "hay_block": {
+                "North": "minecraft:hay_block_side",
+                "West": "minecraft:hay_block_side",
+                "South": "minecraft:hay_block_side",
+                "East": "minecraft:hay_block_side",
+                "Top": "minecraft:hay_block_top",
+                "Bottom": "minecraft:hay_block_top"
+            },
+            "hopper": {
+                "North": "minecraft:hopper_outside",
+                "West": "minecraft:hopper_outside",
+                "South": "minecraft:hopper_outside",
+                "East": "minecraft:hopper_outside",
+                "Top": "minecraft:hopper_inside",
+                "Bottom": "minecraft:hopper_inside"
+            },
+            "jigsaw": {
+                "North": "minecraft:jigsaw_top",
+                "West": "minecraft:jigsaw_side",
+                "South": "minecraft:jigsaw_bottom",
+                "East": "minecraft:jigsaw_side",
+                "Top": "minecraft:jigsaw_lock",
+                "Bottom": "minecraft:jigsaw_side"
+            },
+            "jungle_log": {
+                "North": "minecraft:jungle_log",
+                "West": "minecraft:jungle_log",
+                "South": "minecraft:jungle_log",
+                "East": "minecraft:jungle_log",
+                "Top": "minecraft:jungle_log_top",
+                "Bottom": "minecraft:jungle_log_top"
+            },
+            "mangrove_log": {
+                "North": "minecraft:mangrove_log",
+                "West": "minecraft:mangrove_log",
+                "South": "minecraft:mangrove_log",
+                "East": "minecraft:mangrove_log",
+                "Top": "minecraft:mangrove_log_top",
+                "Bottom": "minecraft:mangrove_log_top"
+            },
+            "muddy_mangrove_roots": {
+                "North": "minecraft:muddy_mangrove_roots_side",
+                "West": "minecraft:muddy_mangrove_roots_side",
+                "South": "minecraft:muddy_mangrove_roots_side",
+                "East": "minecraft:muddy_mangrove_roots_side",
+                "Top": "minecraft:muddy_mangrove_roots_top",
+                "Bottom": "minecraft:muddy_mangrove_roots_top"
+            },
+            "oak_log": {
+                "North": "minecraft:oak_log",
+                "West": "minecraft:oak_log",
+                "South": "minecraft:oak_log",
+                "East": "minecraft:oak_log",
+                "Top": "minecraft:oak_log_top",
+                "Bottom": "minecraft:oak_log_top"
+            },
+            "observer": {
+                "North": "minecraft:observer_front",
+                "West": "minecraft:observer_side",
+                "South": "minecraft:observer_back",
+                "East": "minecraft:observer_side",
+                "Top": "minecraft:observer_top",
+                "Bottom": "minecraft:observer_top"
+            },
+            "ochre_froglight": {
+                "North": "minecraft:ochre_froglight_side",
+                "West": "minecraft:ochre_froglight_side",
+                "South": "minecraft:ochre_froglight_side",
+                "East": "minecraft:ochre_froglight_side",
+                "Top": "minecraft:ochre_froglight_top",
+                "Bottom": "minecraft:ochre_froglight_top"
+            },
+            "pale_oak_log": {
+                "North": "minecraft:pale_oak_log",
+                "West": "minecraft:pale_oak_log",
+                "South": "minecraft:pale_oak_log",
+                "East": "minecraft:pale_oak_log",
+                "Top": "minecraft:pale_oak_log_top",
+                "Bottom": "minecraft:pale_oak_log_top"
+            },
+            "pearlescent_froglight": {
+                "North": "minecraft:pearlescent_froglight_side",
+                "West": "minecraft:pearlescent_froglight_side",
+                "South": "minecraft:pearlescent_froglight_side",
+                "East": "minecraft:pearlescent_froglight_side",
+                "Top": "minecraft:pearlescent_froglight_top",
+                "Bottom": "minecraft:pearlescent_froglight_top"
+            },
+            "piston": {
+                "North": "minecraft:piston_top",
+                "West": "minecraft:piston_side",
+                "South": "minecraft:piston_bottom",
+                "East": "minecraft:piston_side",
+                "Top": "minecraft:piston_side",
+                "Bottom": "minecraft:piston_side"
+            },
+            "polished_basalt": {
+                "North": "minecraft:polished_basalt_side",
+                "West": "minecraft:polished_basalt_side",
+                "South": "minecraft:polished_basalt_side",
+                "East": "minecraft:polished_basalt_side",
+                "Top": "minecraft:polished_basalt_top",
+                "Bottom": "minecraft:polished_basalt_top"
+            },
+            "poplar_log": {
+                "North": "minecraft:poplar_log",
+                "West": "minecraft:poplar_log",
+                "South": "minecraft:poplar_log",
+                "East": "minecraft:poplar_log",
+                "Top": "minecraft:poplar_log_top",
+                "Bottom": "minecraft:poplar_log_top"
+            },
+            "purpur_pillar": {
+                "North": "minecraft:purpur_pillar_side",
+                "West": "minecraft:purpur_pillar_side",
+                "South": "minecraft:purpur_pillar_side",
+                "East": "minecraft:purpur_pillar_side",
+                "Top": "minecraft:purpur_pillar_top",
+                "Bottom": "minecraft:purpur_pillar_top"
+            },
+            "quartz_pillar": {
+                "North": "minecraft:quartz_pillar_side",
+                "West": "minecraft:quartz_pillar_side",
+                "South": "minecraft:quartz_pillar_side",
+                "East": "minecraft:quartz_pillar_side",
+                "Top": "minecraft:quartz_pillar_top",
+                "Bottom": "minecraft:quartz_pillar_top"
+            },
+            "repeating_command_block": {
+                "North": "minecraft:repeating_command_block_front",
+                "West": "minecraft:repeating_command_block_side",
+                "South": "minecraft:repeating_command_block_back",
+                "East": "minecraft:repeating_command_block_side",
+                "Top": "minecraft:repeating_command_block_side",
+                "Bottom": "minecraft:repeating_command_block_side"
+            },
+            "spruce_log": {
+                "North": "minecraft:spruce_log",
+                "West": "minecraft:spruce_log",
+                "South": "minecraft:spruce_log",
+                "East": "minecraft:spruce_log",
+                "Top": "minecraft:spruce_log_top",
+                "Bottom": "minecraft:spruce_log_top"
+            },
+            "stripped_acacia_log": {
+                "North": "minecraft:stripped_acacia_log",
+                "West": "minecraft:stripped_acacia_log",
+                "South": "minecraft:stripped_acacia_log",
+                "East": "minecraft:stripped_acacia_log",
+                "Top": "minecraft:stripped_acacia_log_top",
+                "Bottom": "minecraft:stripped_acacia_log_top"
+            },
+            "stripped_bamboo_block": {
+                "North": "minecraft:stripped_bamboo_block",
+                "West": "minecraft:stripped_bamboo_block",
+                "South": "minecraft:stripped_bamboo_block",
+                "East": "minecraft:stripped_bamboo_block",
+                "Top": "minecraft:stripped_bamboo_block_top",
+                "Bottom": "minecraft:stripped_bamboo_block_top"
+            },
+            "stripped_birch_log": {
+                "North": "minecraft:stripped_birch_log",
+                "West": "minecraft:stripped_birch_log",
+                "South": "minecraft:stripped_birch_log",
+                "East": "minecraft:stripped_birch_log",
+                "Top": "minecraft:stripped_birch_log_top",
+                "Bottom": "minecraft:stripped_birch_log_top"
+            },
+            "stripped_cherry_log": {
+                "North": "minecraft:stripped_cherry_log",
+                "West": "minecraft:stripped_cherry_log",
+                "South": "minecraft:stripped_cherry_log",
+                "East": "minecraft:stripped_cherry_log",
+                "Top": "minecraft:stripped_cherry_log_top",
+                "Bottom": "minecraft:stripped_cherry_log_top"
+            },
+            "stripped_crimson_stem": {
+                "North": "minecraft:stripped_crimson_stem",
+                "West": "minecraft:stripped_crimson_stem",
+                "South": "minecraft:stripped_crimson_stem",
+                "East": "minecraft:stripped_crimson_stem",
+                "Top": "minecraft:stripped_crimson_stem_top",
+                "Bottom": "minecraft:stripped_crimson_stem_top"
+            },
+            "stripped_dark_oak_log": {
+                "North": "minecraft:stripped_dark_oak_log",
+                "West": "minecraft:stripped_dark_oak_log",
+                "South": "minecraft:stripped_dark_oak_log",
+                "East": "minecraft:stripped_dark_oak_log",
+                "Top": "minecraft:stripped_dark_oak_log_top",
+                "Bottom": "minecraft:stripped_dark_oak_log_top"
+            },
+            "stripped_jungle_log": {
+                "North": "minecraft:stripped_jungle_log",
+                "West": "minecraft:stripped_jungle_log",
+                "South": "minecraft:stripped_jungle_log",
+                "East": "minecraft:stripped_jungle_log",
+                "Top": "minecraft:stripped_jungle_log_top",
+                "Bottom": "minecraft:stripped_jungle_log_top"
+            },
+            "stripped_mangrove_log": {
+                "North": "minecraft:stripped_mangrove_log",
+                "West": "minecraft:stripped_mangrove_log",
+                "South": "minecraft:stripped_mangrove_log",
+                "East": "minecraft:stripped_mangrove_log",
+                "Top": "minecraft:stripped_mangrove_log_top",
+                "Bottom": "minecraft:stripped_mangrove_log_top"
+            },
+            "stripped_oak_log": {
+                "North": "minecraft:stripped_oak_log",
+                "West": "minecraft:stripped_oak_log",
+                "South": "minecraft:stripped_oak_log",
+                "East": "minecraft:stripped_oak_log",
+                "Top": "minecraft:stripped_oak_log_top",
+                "Bottom": "minecraft:stripped_oak_log_top"
+            },
+            "stripped_pale_oak_log": {
+                "North": "minecraft:stripped_pale_oak_log",
+                "West": "minecraft:stripped_pale_oak_log",
+                "South": "minecraft:stripped_pale_oak_log",
+                "East": "minecraft:stripped_pale_oak_log",
+                "Top": "minecraft:stripped_pale_oak_log_top",
+                "Bottom": "minecraft:stripped_pale_oak_log_top"
+            },
+            "stripped_poplar_log": {
+                "North": "minecraft:stripped_poplar_log",
+                "West": "minecraft:stripped_poplar_log",
+                "South": "minecraft:stripped_poplar_log",
+                "East": "minecraft:stripped_poplar_log",
+                "Top": "minecraft:stripped_poplar_log_top",
+                "Bottom": "minecraft:stripped_poplar_log_top"
+            },
+            "stripped_spruce_log": {
+                "North": "minecraft:stripped_spruce_log",
+                "West": "minecraft:stripped_spruce_log",
+                "South": "minecraft:stripped_spruce_log",
+                "East": "minecraft:stripped_spruce_log",
+                "Top": "minecraft:stripped_spruce_log_top",
+                "Bottom": "minecraft:stripped_spruce_log_top"
+            },
+            "stripped_warped_stem": {
+                "North": "minecraft:stripped_warped_stem",
+                "West": "minecraft:stripped_warped_stem",
+                "South": "minecraft:stripped_warped_stem",
+                "East": "minecraft:stripped_warped_stem",
+                "Top": "minecraft:stripped_warped_stem_top",
+                "Bottom": "minecraft:stripped_warped_stem_top"
+            },
+            "verdant_froglight": {
+                "North": "minecraft:verdant_froglight_side",
+                "West": "minecraft:verdant_froglight_side",
+                "South": "minecraft:verdant_froglight_side",
+                "East": "minecraft:verdant_froglight_side",
+                "Top": "minecraft:verdant_froglight_top",
+                "Bottom": "minecraft:verdant_froglight_top"
+            },
+            "warped_stem": {
+                "North": "minecraft:warped_stem",
+                "West": "minecraft:warped_stem",
+                "South": "minecraft:warped_stem",
+                "East": "minecraft:warped_stem",
+                "Top": "minecraft:warped_stem_top",
+                "Bottom": "minecraft:warped_stem_top"
+            }
+        },
+        "Doors": [
+            "acacia_door",
+            "bamboo_door",
+            "birch_door",
+            "cherry_door",
+            "copper_door",
+            "crimson_door",
+            "dark_oak_door",
+            "exposed_copper_door",
+            "iron_door",
+            "jungle_door",
+            "mangrove_door",
+            "oak_door",
+            "oxidized_copper_door",
+            "pale_oak_door",
+            "poplar_door",
+            "spruce_door",
+            "warped_door",
+            "weathered_copper_door"
+        ],
+        "DoorsTexture": {
+            "acacia_door": {
+                "Top": "minecraft:acacia_door_top",
+                "Bottom": "minecraft:acacia_door_bottom"
+            },
+            "bamboo_door": {
+                "Top": "minecraft:bamboo_door_top",
+                "Bottom": "minecraft:bamboo_door_bottom"
+            },
+            "birch_door": {
+                "Top": "minecraft:birch_door_top",
+                "Bottom": "minecraft:birch_door_bottom"
+            },
+            "cherry_door": {
+                "Top": "minecraft:cherry_door_top",
+                "Bottom": "minecraft:cherry_door_bottom"
+            },
+            "copper_door": {
+                "Top": "minecraft:copper_door_top",
+                "Bottom": "minecraft:copper_door_bottom"
+            },
+            "crimson_door": {
+                "Top": "minecraft:crimson_door_top",
+                "Bottom": "minecraft:crimson_door_bottom"
+            },
+            "dark_oak_door": {
+                "Top": "minecraft:dark_oak_door_top",
+                "Bottom": "minecraft:dark_oak_door_bottom"
+            },
+            "exposed_copper_door": {
+                "Top": "minecraft:exposed_copper_door_top",
+                "Bottom": "minecraft:exposed_copper_door_bottom"
+            },
+            "iron_door": {
+                "Top": "minecraft:iron_door_top",
+                "Bottom": "minecraft:iron_door_bottom"
+            },
+            "jungle_door": {
+                "Top": "minecraft:jungle_door_top",
+                "Bottom": "minecraft:jungle_door_bottom"
+            },
+            "mangrove_door": {
+                "Top": "minecraft:mangrove_door_top",
+                "Bottom": "minecraft:mangrove_door_bottom"
+            },
+            "oak_door": {
+                "Top": "minecraft:oak_door_top",
+                "Bottom": "minecraft:oak_door_bottom"
+            },
+            "oxidized_copper_door": {
+                "Top": "minecraft:oxidized_copper_door_top",
+                "Bottom": "minecraft:oxidized_copper_door_bottom"
+            },
+            "pale_oak_door": {
+                "Top": "minecraft:pale_oak_door_top",
+                "Bottom": "minecraft:pale_oak_door_bottom"
+            },
+            "poplar_door": {
+                "Top": "minecraft:poplar_door_top",
+                "Bottom": "minecraft:poplar_door_bottom"
+            },
+            "spruce_door": {
+                "Top": "minecraft:spruce_door_top",
+                "Bottom": "minecraft:spruce_door_bottom"
+            },
+            "warped_door": {
+                "Top": "minecraft:warped_door_top",
+                "Bottom": "minecraft:warped_door_bottom"
+            },
+            "weathered_copper_door": {
+                "Top": "minecraft:weathered_copper_door_top",
+                "Bottom": "minecraft:weathered_copper_door_bottom"
+            }
+        },
+        "TransparentBlocks": [
+            "black_stained_glass",
+            "black_stained_glass_pane",
+            "blue_stained_glass",
+            "blue_stained_glass_pane",
+            "brown_stained_glass",
+            "brown_stained_glass_pane",
+            "cyan_stained_glass",
+            "cyan_stained_glass_pane",
+            "glass",
+            "glass_pane",
+            "gray_stained_glass",
+            "gray_stained_glass_pane",
+            "green_stained_glass",
+            "green_stained_glass_pane",
+            "light_blue_stained_glass",
+            "light_blue_stained_glass_pane",
+            "light_gray_stained_glass",
+            "light_gray_stained_glass_pane",
+            "lime_stained_glass",
+            "lime_stained_glass_pane",
+            "magenta_stained_glass",
+            "magenta_stained_glass_pane",
+            "orange_stained_glass",
+            "orange_stained_glass_pane",
+            "pink_stained_glass",
+            "pink_stained_glass_pane",
+            "purple_stained_glass",
+            "purple_stained_glass_pane",
+            "red_stained_glass",
+            "red_stained_glass_pane",
+            "tinted_glass",
+            "white_stained_glass",
+            "white_stained_glass_pane",
+            "yellow_stained_glass",
+            "yellow_stained_glass_pane",
+            "water",
+            "lava"
+        ],
+        "LightEmittingBlocks": {
+            "AlwaysLit": [
+                "amethyst_cluster",
+                "cave_vines",
+                "cave_vines_plant",
+                "copper_bulb",
+                "copper_lantern",
+                "copper_torch",
+                "crying_obsidian",
+                "deepslate_redstone_ore",
+                "end_rod",
+                "exposed_copper_bulb",
+                "exposed_copper_lantern",
+                "fire",
+                "glow_lichen",
+                "glowstone",
+                "jack_o_lantern",
+                "lantern",
+                "large_amethyst_bud",
+                "lava",
+                "magma",
+                "medium_amethyst_bud",
+                "nether_portal",
+                "ochre_froglight",
+                "oxidized_copper_bulb",
+                "oxidized_copper_lantern",
+                "pearlescent_froglight",
+                "redstone_ore",
+                "redstone_torch",
+                "respawn_anchor",
+                "sculk_catalyst",
+                "sculk_sensor",
+                "sea_lantern",
+                "sea_pickle",
+                "shroomlight",
+                "small_amethyst_bud",
+                "soul_fire",
+                "soul_lantern",
+                "soul_torch",
+                "torch",
+                "verdant_froglight",
+                "weathered_copper_bulb",
+                "weathered_copper_lantern"
+            ],
+            "Conditional": {
+                "furnace": {
+                    "StateKey": "lit",
+                    "StateValue": "true"
+                },
+                "blast_furnace": {
+                    "StateKey": "lit",
+                    "StateValue": "true"
+                },
+                "smoker": {
+                    "StateKey": "lit",
+                    "StateValue": "true"
+                },
+                "redstone_lamp": {
+                    "StateKey": "lit",
+                    "StateValue": "true"
+                },
+                "campfire": {
+                    "StateKey": "lit",
+                    "StateValue": "true"
+                },
+                "soul_campfire": {
+                    "StateKey": "lit",
+                    "StateValue": "true"
+                }
+            }
+        },
+        "Beds": [
+            "bed",
+            "black_bed",
+            "blue_bed",
+            "brown_bed",
+            "cyan_bed",
+            "gray_bed",
+            "green_bed",
+            "light_blue_bed",
+            "light_gray_bed",
+            "lime_bed",
+            "magenta_bed",
+            "orange_bed",
+            "pink_bed",
+            "purple_bed",
+            "red_bed",
+            "straw_bed",
+            "white_bed",
+            "yellow_bed"
+        ],
+        "BedsTexture": {
+            "bed": {
+                "Head": "minecraft:red_bed_head_up",
+                "Foot": "minecraft:red_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:red_bed_head_east",
+                    "HeadWest": "minecraft:red_bed_head_west",
+                    "FootEast": "minecraft:red_bed_foot_east",
+                    "FootWest": "minecraft:red_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:red_bed_foot_south"
+            },
+            "black_bed": {
+                "Head": "minecraft:black_bed_head_up",
+                "Foot": "minecraft:black_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:black_bed_head_east",
+                    "HeadWest": "minecraft:black_bed_head_west",
+                    "FootEast": "minecraft:black_bed_foot_east",
+                    "FootWest": "minecraft:black_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:black_bed_foot_south"
+            },
+            "blue_bed": {
+                "Head": "minecraft:blue_bed_head_up",
+                "Foot": "minecraft:blue_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:blue_bed_head_east",
+                    "HeadWest": "minecraft:blue_bed_head_west",
+                    "FootEast": "minecraft:blue_bed_foot_east",
+                    "FootWest": "minecraft:blue_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:blue_bed_foot_south"
+            },
+            "brown_bed": {
+                "Head": "minecraft:brown_bed_head_up",
+                "Foot": "minecraft:brown_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:brown_bed_head_east",
+                    "HeadWest": "minecraft:brown_bed_head_west",
+                    "FootEast": "minecraft:brown_bed_foot_east",
+                    "FootWest": "minecraft:brown_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:brown_bed_foot_south"
+            },
+            "cyan_bed": {
+                "Head": "minecraft:cyan_bed_head_up",
+                "Foot": "minecraft:cyan_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:cyan_bed_head_east",
+                    "HeadWest": "minecraft:cyan_bed_head_west",
+                    "FootEast": "minecraft:cyan_bed_foot_east",
+                    "FootWest": "minecraft:cyan_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:cyan_bed_foot_south"
+            },
+            "gray_bed": {
+                "Head": "minecraft:gray_bed_head_up",
+                "Foot": "minecraft:gray_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:gray_bed_head_east",
+                    "HeadWest": "minecraft:gray_bed_head_west",
+                    "FootEast": "minecraft:gray_bed_foot_east",
+                    "FootWest": "minecraft:gray_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:gray_bed_foot_south"
+            },
+            "green_bed": {
+                "Head": "minecraft:green_bed_head_up",
+                "Foot": "minecraft:green_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:green_bed_head_east",
+                    "HeadWest": "minecraft:green_bed_head_west",
+                    "FootEast": "minecraft:green_bed_foot_east",
+                    "FootWest": "minecraft:green_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:green_bed_foot_south"
+            },
+            "light_blue_bed": {
+                "Head": "minecraft:light_blue_bed_head_up",
+                "Foot": "minecraft:light_blue_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:light_blue_bed_head_east",
+                    "HeadWest": "minecraft:light_blue_bed_head_west",
+                    "FootEast": "minecraft:light_blue_bed_foot_east",
+                    "FootWest": "minecraft:light_blue_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:light_blue_bed_foot_south"
+            },
+            "light_gray_bed": {
+                "Head": "minecraft:light_gray_bed_head_up",
+                "Foot": "minecraft:light_gray_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:light_gray_bed_head_east",
+                    "HeadWest": "minecraft:light_gray_bed_head_west",
+                    "FootEast": "minecraft:light_gray_bed_foot_east",
+                    "FootWest": "minecraft:light_gray_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:light_gray_bed_foot_south"
+            },
+            "lime_bed": {
+                "Head": "minecraft:lime_bed_head_up",
+                "Foot": "minecraft:lime_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:lime_bed_head_east",
+                    "HeadWest": "minecraft:lime_bed_head_west",
+                    "FootEast": "minecraft:lime_bed_foot_east",
+                    "FootWest": "minecraft:lime_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:lime_bed_foot_south"
+            },
+            "magenta_bed": {
+                "Head": "minecraft:magenta_bed_head_up",
+                "Foot": "minecraft:magenta_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:magenta_bed_head_east",
+                    "HeadWest": "minecraft:magenta_bed_head_west",
+                    "FootEast": "minecraft:magenta_bed_foot_east",
+                    "FootWest": "minecraft:magenta_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:magenta_bed_foot_south"
+            },
+            "orange_bed": {
+                "Head": "minecraft:orange_bed_head_up",
+                "Foot": "minecraft:orange_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:orange_bed_head_east",
+                    "HeadWest": "minecraft:orange_bed_head_west",
+                    "FootEast": "minecraft:orange_bed_foot_east",
+                    "FootWest": "minecraft:orange_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:orange_bed_foot_south"
+            },
+            "pink_bed": {
+                "Head": "minecraft:pink_bed_head_up",
+                "Foot": "minecraft:pink_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:pink_bed_head_east",
+                    "HeadWest": "minecraft:pink_bed_head_west",
+                    "FootEast": "minecraft:pink_bed_foot_east",
+                    "FootWest": "minecraft:pink_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:pink_bed_foot_south"
+            },
+            "purple_bed": {
+                "Head": "minecraft:purple_bed_head_up",
+                "Foot": "minecraft:purple_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:purple_bed_head_east",
+                    "HeadWest": "minecraft:purple_bed_head_west",
+                    "FootEast": "minecraft:purple_bed_foot_east",
+                    "FootWest": "minecraft:purple_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:purple_bed_foot_south"
+            },
+            "red_bed": {
+                "Head": "minecraft:red_bed_head_up",
+                "Foot": "minecraft:red_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:red_bed_head_east",
+                    "HeadWest": "minecraft:red_bed_head_west",
+                    "FootEast": "minecraft:red_bed_foot_east",
+                    "FootWest": "minecraft:red_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:red_bed_foot_south"
+            },
+            "straw_bed": {
+                "Head": "minecraft:straw_bed",
+                "Foot": "minecraft:straw_bed",
+                "Side": {
+                    "HeadEast": "minecraft:straw_bed",
+                    "HeadWest": "minecraft:straw_bed",
+                    "FootEast": "minecraft:straw_bed",
+                    "FootWest": "minecraft:straw_bed"
+                },
+                "HeadEnd": "minecraft:straw_bed",
+                "FootEnd": "minecraft:straw_bed"
+            },
+            "white_bed": {
+                "Head": "minecraft:white_bed_head_up",
+                "Foot": "minecraft:white_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:white_bed_head_east",
+                    "HeadWest": "minecraft:white_bed_head_west",
+                    "FootEast": "minecraft:white_bed_foot_east",
+                    "FootWest": "minecraft:white_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:white_bed_foot_south"
+            },
+            "yellow_bed": {
+                "Head": "minecraft:yellow_bed_head_up",
+                "Foot": "minecraft:yellow_bed_foot_up",
+                "Side": {
+                    "HeadEast": "minecraft:yellow_bed_head_east",
+                    "HeadWest": "minecraft:yellow_bed_head_west",
+                    "FootEast": "minecraft:yellow_bed_foot_east",
+                    "FootWest": "minecraft:yellow_bed_foot_west"
+                },
+                "HeadEnd": "minecraft:bed_head_north",
+                "FootEnd": "minecraft:yellow_bed_foot_south"
+            }
+        },
+        "RenderStyle": {
+            "Full": [
+                "hopper",
+                "piston"
+            ],
+            "BottomHalf": [
+                "smooth_stone_slab",
+                "*_slab",
+                "*_slabs"
+            ],
+            "Stair": [
+                "*_stairs",
+                "*_stair"
+            ],
+            "CenteredPlant": [
+                "allium",
+                "azalea",
+                "azure_bluet",
+                "blue_orchid",
+                "brown_mushroom",
+                "bush",
+                "cactus_flower",
+                "closed_eyeblossom",
+                "cornflower",
+                "crimson_fungus",
+                "crimson_roots",
+                "dandelion",
+                "dead_bush",
+                "fern",
+                "firefly_bush",
+                "flowering_azalea",
+                "golden_dandelion",
+                "lily_of_the_valley",
+                "nether_sprouts",
+                "open_eyeblossom",
+                "orange_tulip",
+                "oxeye_daisy",
+                "pink_petals",
+                "pink_tulip",
+                "poppy",
+                "red_mushroom",
+                "red_shrub",
+                "red_tulip",
+                "short_dry_grass",
+                "short_grass",
+                "spore_blossom",
+                "torchflower",
+                "warped_fungus",
+                "warped_roots",
+                "white_tulip",
+                "wildflowers",
+                "wither_rose"
+            ],
+            "TallPlant": [
+                "large_fern",
+                "lilac",
+                "peony",
+                "rose_bush",
+                "sunflower",
+                "tall_dry_grass",
+                "tall_grass",
+                "tall_seagrass"
+            ],
+            "ThinPillar": [
+                "copper_bars",
+                "copper_chain",
+                "copper_lantern",
+                "end_rod",
+                "exposed_copper_bars",
+                "exposed_copper_chain",
+                "exposed_copper_lantern",
+                "exposed_lightning_rod",
+                "iron_bars",
+                "iron_chain",
+                "lantern",
+                "lightning_rod",
+                "oxidized_copper_bars",
+                "oxidized_copper_chain",
+                "oxidized_copper_lantern",
+                "oxidized_lightning_rod",
+                "soul_lantern",
+                "weathered_copper_bars",
+                "weathered_copper_chain",
+                "weathered_copper_lantern",
+                "weathered_lightning_rod"
+            ],
+            "SmallObject": [
+                "bell",
+                "brewing_stand",
+                "cake",
+                "chiseled_bookshelf",
+                "dragon_egg",
+                "enchanting_table",
+                "end_portal_frame",
+                "flower_pot",
+                "glow_item_frame",
+                "grindstone",
+                "item_frame",
+                "lectern",
+                "lever",
+                "potted_azalea_bush",
+                "potted_flowering_azalea_bush",
+                "sea_pickle",
+                "stonecutter",
+                "tripwire_hook"
+            ],
+            "Flat": [
+                "activator_rail",
+                "detector_rail",
+                "fire",
+                "leaf_litter",
+                "nether_portal",
+                "powered_rail",
+                "rail",
+                "redstone_wire",
+                "soul_fire",
+                "tripwire"
+            ],
+            "Liquid": [
+                "lava",
+                "water"
+            ],
+            "Attached": [
+                "brain_coral_fan",
+                "bubble_coral_fan",
+                "cave_vines",
+                "cave_vines_plant",
+                "cobweb",
+                "copper_torch",
+                "dead_brain_coral_fan",
+                "dead_bubble_coral_fan",
+                "dead_fire_coral_fan",
+                "dead_horn_coral_fan",
+                "dead_tube_coral_fan",
+                "fire_coral_fan",
+                "glow_lichen",
+                "hanging_roots",
+                "horn_coral_fan",
+                "kelp",
+                "kelp_plant",
+                "ladder",
+                "pale_hanging_moss",
+                "redstone_torch",
+                "sculk_vein",
+                "seagrass",
+                "soul_torch",
+                "torch",
+                "tube_coral_fan",
+                "twisting_vines",
+                "twisting_vines_plant",
+                "vine",
+                "weeping_vines",
+                "weeping_vines_plant"
+            ],
+            "Carpet": [
+                "pale_moss_carpet"
+            ],
+            "Door": [
+                "*_door"
+            ],
+            "Trapdoor": [
+                "*_trapdoor"
+            ],
+            "Bed": [
+                "bed",
+                "*_bed"
+            ],
+            "Fence": [
+                "iron_bars",
+                "*_fence"
+            ],
+            "FenceGate": [
+                "*_fence_gate"
+            ],
+            "Crop": [
+                "beetroots",
+                "carrots",
+                "cocoa",
+                "melon_stem",
+                "nether_wart",
+                "pitcher_crop",
+                "potatoes",
+                "pumpkin_stem",
+                "sweet_berry_bush",
+                "torchflower_crop",
+                "wheat"
+            ],
+            "Default": [
+                "acacia_sapling",
+                "acacia_shelf",
+                "amethyst_cluster",
+                "bamboo",
+                "bamboo_shelf",
+                "big_dripleaf",
+                "big_dripleaf_stem",
+                "birch_sapling",
+                "birch_shelf",
+                "black_shulker_box",
+                "black_stained_glass_pane",
+                "blue_shulker_box",
+                "blue_stained_glass_pane",
+                "brain_coral",
+                "brown_mushroom_block",
+                "brown_shulker_box",
+                "brown_stained_glass_pane",
+                "bubble_coral",
+                "calibrated_sculk_sensor",
+                "campfire",
+                "cauldron",
+                "cherry_sapling",
+                "cherry_shelf",
+                "chipped_anvil",
+                "chorus_flower",
+                "chorus_plant",
+                "comparator",
+                "composter",
+                "conduit",
+                "crimson_shelf",
+                "cyan_shulker_box",
+                "cyan_stained_glass_pane",
+                "damaged_anvil",
+                "dark_oak_sapling",
+                "dark_oak_shelf",
+                "daylight_detector",
+                "dead_brain_coral",
+                "dead_bubble_coral",
+                "dead_fire_coral",
+                "dead_horn_coral",
+                "dead_tube_coral",
+                "dirt_path",
+                "farmland",
+                "fire_coral",
+                "frogspawn",
+                "glass_pane",
+                "gray_shulker_box",
+                "gray_stained_glass_pane",
+                "green_shulker_box",
+                "green_stained_glass_pane",
+                "heavy_core",
+                "horn_coral",
+                "jungle_sapling",
+                "jungle_shelf",
+                "large_amethyst_bud",
+                "light_blue_shulker_box",
+                "light_blue_stained_glass_pane",
+                "light_gray_shulker_box",
+                "light_gray_stained_glass_pane",
+                "lily_pad",
+                "lime_shulker_box",
+                "lime_stained_glass_pane",
+                "magenta_shulker_box",
+                "magenta_stained_glass_pane",
+                "mangrove_propagule",
+                "mangrove_roots",
+                "mangrove_shelf",
+                "medium_amethyst_bud",
+                "mushroom_stem",
+                "oak_sapling",
+                "oak_shelf",
+                "orange_shulker_box",
+                "orange_stained_glass_pane",
+                "pale_oak_sapling",
+                "pale_oak_shelf",
+                "pink_shulker_box",
+                "pink_stained_glass_pane",
+                "pointed_dripstone",
+                "poplar_sapling",
+                "poplar_shelf",
+                "purple_shulker_box",
+                "purple_stained_glass_pane",
+                "red_mushroom_block",
+                "red_shulker_box",
+                "red_stained_glass_pane",
+                "repeater",
+                "resin_clump",
+                "scaffolding",
+                "sculk_sensor",
+                "sculk_shrieker",
+                "shelf_mushroom",
+                "shulker_box",
+                "small_amethyst_bud",
+                "small_dripleaf",
+                "sniffer_egg",
+                "soul_campfire",
+                "spruce_sapling",
+                "spruce_shelf",
+                "sugar_cane",
+                "sulfur_spike",
+                "tube_coral",
+                "turtle_egg",
+                "warped_shelf",
+                "white_shulker_box",
+                "white_stained_glass_pane",
+                "yellow_shulker_box",
+                "yellow_stained_glass_pane"
+            ]
+        },
+        "RenderStyleRules": {
+            "Crop": {
+                "Alignment": "Bottom",
+                "HeightScale": 0.8
+            },
+            "TallPlant": {
+                "HeightCells": 2,
+                "ExtendUpwardCells": 1
+            },
+            "Default": {
+                "Alignment": "Center",
+                "Scale": "Reduced"
+            }
+        },
+        "Transparency": {
+            "water": "SemiTransparent"
+        }
+    },
+    "Functional": {
+        "FuncBlocks": [
+            "acacia_door",
+            "acacia_trapdoor",
+            "activator_rail",
+            "amethyst_cluster",
+            "bamboo",
+            "bamboo_door",
+            "bamboo_fence",
+            "bamboo_fence_gate",
+            "bamboo_trapdoor",
+            "barrel",
+            "bed",
+            "beetroots",
+            "bell",
+            "big_dripleaf_stem",
+            "birch_door",
+            "birch_trapdoor",
+            "black_bed",
+            "blue_bed",
+            "brewing_stand",
+            "brown_bed",
+            "budding_amethyst",
+            "cactus_flower",
+            "cake",
+            "campfire",
+            "carrots",
+            "cartography_table",
+            "cauldron",
+            "cave_vines",
+            "cave_vines_plant",
+            "cherry_door",
+            "cherry_trapdoor",
+            "chiseled_bookshelf",
+            "chorus_flower",
+            "chorus_plant",
+            "cocoa",
+            "comparator",
+            "composter",
+            "conduit",
+            "copper_door",
+            "copper_trapdoor",
+            "crafter",
+            "crafting_table",
+            "crimson_door",
+            "crimson_trapdoor",
+            "cyan_bed",
+            "dark_oak_door",
+            "dark_oak_trapdoor",
+            "daylight_detector",
+            "deepslate_redstone_ore",
+            "detector_rail",
+            "dispenser",
+            "dragon_egg",
+            "dropper",
+            "enchanting_table",
+            "end_portal_frame",
+            "exposed_copper_door",
+            "exposed_copper_trapdoor",
+            "farmland",
+            "fletching_table",
+            "flower_pot",
+            "frogspawn",
+            "furnace",
+            "glow_item_frame",
+            "gray_bed",
+            "green_bed",
+            "grindstone",
+            "hopper",
+            "iron_door",
+            "iron_trapdoor",
+            "item_frame",
+            "jukebox",
+            "jungle_door",
+            "jungle_trapdoor",
+            "kelp",
+            "kelp_plant",
+            "ladder",
+            "large_amethyst_bud",
+            "lectern",
+            "lever",
+            "light_blue_bed",
+            "light_gray_bed",
+            "lime_bed",
+            "loom",
+            "magenta_bed",
+            "mangrove_door",
+            "mangrove_trapdoor",
+            "medium_amethyst_bud",
+            "melon_stem",
+            "nether_wart",
+            "note_block",
+            "oak_door",
+            "oak_trapdoor",
+            "observer",
+            "orange_bed",
+            "oxidized_copper_door",
+            "oxidized_copper_trapdoor",
+            "pale_oak_door",
+            "pale_oak_trapdoor",
+            "pink_bed",
+            "piston",
+            "pitcher_crop",
+            "poplar_door",
+            "poplar_trapdoor",
+            "potatoes",
+            "powered_rail",
+            "pumpkin_stem",
+            "purple_bed",
+            "red_bed",
+            "redstone_lamp",
+            "redstone_ore",
+            "redstone_torch",
+            "redstone_wire",
+            "repeater",
+            "scaffolding",
+            "sculk_sensor",
+            "sculk_shrieker",
+            "sea_pickle",
+            "small_amethyst_bud",
+            "small_dripleaf_stem",
+            "smithing_table",
+            "smoker",
+            "soul_campfire",
+            "spawner",
+            "spruce_door",
+            "spruce_trapdoor",
+            "stonecutter",
+            "straw_bed",
+            "sugar_cane",
+            "sweet_berry_bush",
+            "target",
+            "tnt",
+            "torchflower_crop",
+            "trial_spawner",
+            "tripwire",
+            "tripwire_hook",
+            "turtle_egg",
+            "vault",
+            "warped_door",
+            "warped_trapdoor",
+            "weathered_copper_door",
+            "weathered_copper_trapdoor",
+            "wheat",
+            "white_bed",
+            "yellow_bed"
+        ],
+        "Func": {
+            "acacia_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "acacia_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "bamboo_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "bamboo_fence_gate": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "bamboo_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "birch_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "birch_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "cherry_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "cherry_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "copper_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "copper_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "crimson_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "crimson_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "dark_oak_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "dark_oak_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "exposed_copper_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "exposed_copper_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "iron_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "iron_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "jungle_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "jungle_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "mangrove_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "mangrove_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "oak_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "oak_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "oxidized_copper_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "oxidized_copper_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "pale_oak_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "pale_oak_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "poplar_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "poplar_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "spruce_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "spruce_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "warped_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "warped_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "weathered_copper_door": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "weathered_copper_trapdoor": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "open": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "black_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "blue_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "brown_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "cyan_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "gray_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "green_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "light_blue_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "light_gray_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "lime_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "magenta_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "orange_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "pink_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "purple_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "red_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "straw_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "white_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "yellow_bed": {
+                "OnInteract": "None",
+                "OnSleep": "None"
+            },
+            "barrel": {
+                "OnInteract": "OpenUI"
+            },
+            "brewing_stand": {
+                "OnInteract": "OpenUI",
+                "OnTick": "None"
+            },
+            "cartography_table": {
+                "OnInteract": "OpenUI"
+            },
+            "crafting_table": {
+                "OnInteract": "OpenUI"
+            },
+            "enchanting_table": {
+                "OnInteract": "OpenUI"
+            },
+            "fletching_table": {
+                "OnInteract": "OpenUI"
+            },
+            "grindstone": {
+                "OnInteract": "OpenUI"
+            },
+            "loom": {
+                "OnInteract": "OpenUI"
+            },
+            "smithing_table": {
+                "OnInteract": "OpenUI"
+            },
+            "stonecutter": {
+                "OnInteract": "OpenUI"
+            },
+            "chiseled_bookshelf": {
+                "OnInteract": "Consume"
+            },
+            "crafter": {
+                "OnRedstoneUpdate": "None"
+            },
+            "furnace": {
+                "OnInteract": "OpenUI",
+                "OnTick": "None"
+            },
+            "smoker": {
+                "OnInteract": "OpenUI",
+                "OnTick": "None"
+            },
+            "hopper": {
+                "OnInventoryUpdate": "None"
+            },
+            "lectern": {
+                "OnInteract": "OpenUI",
+                "OnRedstoneUpdate": "None"
+            },
+            "dispenser": {
+                "OnRedstoneUpdate": "None"
+            },
+            "dropper": {
+                "OnRedstoneUpdate": "None"
+            },
+            "activator_rail": {
+                "OnRedstoneUpdate": "None"
+            },
+            "detector_rail": {
+                "OnEntityCollision": "None",
+                "OnRedstoneUpdate": "None"
+            },
+            "powered_rail": {
+                "OnRedstoneUpdate": "None"
+            },
+            "comparator": {
+                "OnInteract": "Toggle",
+                "OnRedstoneUpdate": "None",
+                "State": {
+                    "mode": [
+                        "compare",
+                        "subtract"
+                    ]
+                }
+            },
+            "repeater": {
+                "OnInteract": "Transform",
+                "OnRedstoneUpdate": "None"
+            },
+            "daylight_detector": {
+                "OnRedstoneUpdate": "None",
+                "OnInteract": "Toggle",
+                "State": {
+                    "inverted": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "lever": {
+                "OnInteract": "Toggle",
+                "State": {
+                    "powered": [
+                        "false",
+                        "true"
+                    ]
+                }
+            },
+            "note_block": {
+                "OnInteract": "Transform",
+                "OnRedstoneUpdate": "None"
+            },
+            "observer": {
+                "OnNeighborUpdate": "None",
+                "OnRedstoneUpdate": "None"
+            },
+            "piston": {
+                "OnRedstoneUpdate": "None"
+            },
+            "redstone_lamp": {
+                "OnRedstoneUpdate": "None"
+            },
+            "redstone_ore": {
+                "OnEntityTouch": "Emit",
+                "OnBreak": "None"
+            },
+            "deepslate_redstone_ore": {
+                "OnEntityTouch": "Emit",
+                "OnBreak": "None"
+            },
+            "redstone_torch": {
+                "OnNeighborUpdate": "None"
+            },
+            "redstone_wire": {
+                "OnNeighborUpdate": "None"
+            },
+            "target": {
+                "OnProjectileHit": "Emit"
+            },
+            "tnt": {
+                "OnRedstoneUpdate": "None",
+                "OnIgnited": "None"
+            },
+            "tripwire": {
+                "OnEntityCollision": "None"
+            },
+            "tripwire_hook": {
+                "OnEntityCollision": "None",
+                "OnInteract": "None"
+            },
+            "sculk_sensor": {
+                "OnVibration": "Emit"
+            },
+            "sculk_shrieker": {
+                "OnVibration": "None"
+            },
+            "amethyst_cluster": {
+                "OnRandomTick": "Transform",
+                "OnBreak": "None"
+            },
+            "large_amethyst_bud": {
+                "OnRandomTick": "Transform",
+                "OnBreak": "None"
+            },
+            "medium_amethyst_bud": {
+                "OnRandomTick": "Transform",
+                "OnBreak": "None"
+            },
+            "small_amethyst_bud": {
+                "OnRandomTick": "Transform",
+                "OnBreak": "None"
+            },
+            "budding_amethyst": {
+                "OnRandomTick": "Transform"
+            },
+            "bamboo": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "beetroots": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "carrots": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "cave_vines": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "cave_vines_plant": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "chorus_flower": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "chorus_plant": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "cocoa": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "kelp": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "kelp_plant": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "melon_stem": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "nether_wart": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "pitcher_crop": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "potatoes": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "pumpkin_stem": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "sugar_cane": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "sweet_berry_bush": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "torchflower_crop": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "wheat": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume",
+                "OnBreak": "None"
+            },
+            "big_dripleaf_stem": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume"
+            },
+            "small_dripleaf_stem": {
+                "OnRandomTick": "Transform",
+                "OnUseWithItem": "Consume"
+            },
+            "cactus_flower": {
+                "OnRandomTick": "Transform",
+                "OnBreak": "None"
+            },
+            "bamboo_fence": {
+                "OnEntityCollision": "None",
+                "OnInteract": "None"
+            },
+            "bell": {
+                "OnInteract": "Emit"
+            },
+            "cake": {
+                "OnInteract": "Consume"
+            },
+            "campfire": {
+                "OnUseWithFood": "Consume",
+                "OnUseWithWater": "Consume"
+            },
+            "soul_campfire": {
+                "OnUseWithFood": "Consume",
+                "OnUseWithWater": "Consume"
+            },
+            "cauldron": {
+                "OnUseWithItem": "Consume"
+            },
+            "composter": {
+                "OnUseWithItem": "Consume",
+                "OnInteract": "None"
+            },
+            "conduit": {
+                "OnNearbyEntity": "None"
+            },
+            "dragon_egg": {
+                "OnInteract": "None"
+            },
+            "end_portal_frame": {
+                "OnUseWithItem": "Consume",
+                "OnEntityCollision": "None"
+            },
+            "farmland": {
+                "OnRandomTick": "None",
+                "OnEntityCollision": "None"
+            },
+            "flower_pot": {
+                "OnUseWithItem": "Consume",
+                "OnInteract": "Consume"
+            },
+            "frogspawn": {
+                "OnRandomTick": "Transform",
+                "OnEntityCollision": "None"
+            },
+            "turtle_egg": {
+                "OnRandomTick": "Transform",
+                "OnEntityCollision": "None"
+            },
+            "glow_item_frame": {
+                "OnUseWithItem": "Consume",
+                "OnInteract": "Consume"
+            },
+            "item_frame": {
+                "OnUseWithItem": "Consume",
+                "OnInteract": "Consume"
+            },
+            "jukebox": {
+                "OnUseWithItem": "Consume",
+                "OnInteract": "Consume"
+            },
+            "ladder": {
+                "OnEntityCollision": "None"
+            },
+            "scaffolding": {
+                "OnPlace": "None",
+                "OnBreak": "None"
+            },
+            "sea_pickle": {
+                "OnUseWithItem": "Consume"
+            },
+            "spawner": {
+                "OnEntityNearby": "None"
+            },
+            "trial_spawner": {
+                "OnEntityNearby": "None"
+            },
+            "vault": {
+                "OnEntityNearby": "None",
+                "OnUseWithItem": "Consume"
+            }
+        },
+        "DebugBlocks": [
+            "test_block",
+            "test_instance_block",
+            "structure_block",
+            "jigsaw"
+        ]
+    },
+    "_conflicts": [
+        {
+            "Block": "pink_petals",
+            "Kept": "CenteredPlant",
+            "Ignored": "Flat"
+        },
+        {
+            "Block": "torchflower",
+            "Kept": "CenteredPlant",
+            "Ignored": "Attached"
+        },
+        {
+            "Block": "tall_seagrass",
+            "Kept": "TallPlant",
+            "Ignored": "Attached"
+        }
+    ]
+}
