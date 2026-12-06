@@ -1,0 +1,306 @@
+{
+    "minecraft:furnace": {
+        "Frames": 1,
+        "Framerate": 10,
+        "Loop": true,
+        "Interpolate": false,
+        "IsWorking": true,
+        "Texture": "minecraft:furnace_front_on"
+    },
+    "minecraft:blast_furnace": {
+        "Frames": 2,
+        "Framerate": 6,
+        "Loop": true,
+        "Interpolate": true,
+        "IsWorking": true,
+        "Texture": "minecraft:blast_furnace_front_on"
+    },
+    "minecraft:smoker": {
+        "Frames": 3,
+        "Framerate": 6,
+        "Loop": true,
+        "Interpolate": true,
+        "IsWorking": true,
+        "Texture": "minecraft:smoker_front_on"
+    },
+    "minecraft:chain_command_block": {
+        "Frames": 4,
+        "Framerate": 4,
+        "Loop": true,
+        "Texture": "minecraft:chain_command_block_front",
+        "FaceTextures": {
+            "North": "minecraft:chain_command_block_front",
+            "West": "minecraft:chain_command_block_side",
+            "South": "minecraft:chain_command_block_back",
+            "East": "minecraft:chain_command_block_side",
+            "Top": "minecraft:chain_command_block_side",
+            "Bottom": "minecraft:chain_command_block_side"
+        }
+    },
+    "minecraft:command_block": {
+        "Frames": 4,
+        "Framerate": 4,
+        "Loop": true,
+        "Texture": "minecraft:command_block_front",
+        "FaceTextures": {
+            "North": "minecraft:command_block_front",
+            "West": "minecraft:command_block_side",
+            "South": "minecraft:command_block_back",
+            "East": "minecraft:command_block_side",
+            "Top": "minecraft:command_block_side",
+            "Bottom": "minecraft:command_block_side"
+        }
+    },
+    "minecraft:repeating_command_block": {
+        "Frames": 4,
+        "Framerate": 4,
+        "Loop": true,
+        "Texture": "minecraft:repeating_command_block_front",
+        "FaceTextures": {
+            "North": "minecraft:repeating_command_block_front",
+            "West": "minecraft:repeating_command_block_side",
+            "South": "minecraft:repeating_command_block_back",
+            "East": "minecraft:repeating_command_block_side",
+            "Top": "minecraft:repeating_command_block_side",
+            "Bottom": "minecraft:repeating_command_block_side"
+        }
+    },
+    "minecraft:torch": {
+        "Frames": 32,
+        "Framerate": 10,
+        "Loop": true,
+        "IsOverlay": true,
+        "BaseTexture": "minecraft:torch",
+        "Texture": "minecraft:fire_0"
+    },
+    "minecraft:wall_torch": {
+        "Frames": 32,
+        "Framerate": 10,
+        "Loop": true,
+        "IsOverlay": true,
+        "BaseTexture": "minecraft:torch",
+        "Texture": "minecraft:fire_0"
+    },
+    "minecraft:soul_torch": {
+        "Frames": 32,
+        "Framerate": 10,
+        "Loop": true,
+        "IsOverlay": true,
+        "BaseTexture": "minecraft:soul_torch",
+        "Texture": "minecraft:soul_fire_0"
+    },
+    "minecraft:soul_wall_torch": {
+        "Frames": 32,
+        "Framerate": 10,
+        "Loop": true,
+        "IsOverlay": true,
+        "BaseTexture": "minecraft:soul_torch",
+        "Texture": "minecraft:soul_fire_0"
+    },
+    "minecraft:fire": {
+        "Frames": 32,
+        "Framerate": 10,
+        "Loop": true,
+        "Texture": "minecraft:fire_0"
+    },
+    "minecraft:soul_fire": {
+        "Frames": 32,
+        "Framerate": 10,
+        "Loop": true,
+        "Texture": "minecraft:soul_fire_0"
+    },
+    "minecraft:lava": {
+        "Frames": 20,
+        "Framerate": 4,
+        "Loop": true,
+        "Texture": "minecraft:lava_still"
+    },
+    "minecraft:flowing_lava": {
+        "Frames": 16,
+        "Framerate": 5,
+        "Loop": true,
+        "Texture": "minecraft:lava_flow"
+    },
+    "minecraft:water": {
+        "Frames": 32,
+        "Framerate": 5,
+        "Loop": true,
+        "Texture": "minecraft:water_still"
+    },
+    "minecraft:flowing_water": {
+        "Frames": 32,
+        "Framerate": 6,
+        "Loop": true,
+        "Texture": "minecraft:water_flow"
+    },
+    "minecraft:campfire": {
+        "Frames": 8,
+        "Framerate": 8,
+        "Loop": true,
+        "IsOverlay": true,
+        "IsWorking": true,
+        "BaseTexture": "minecraft:campfire_log",
+        "UnderlayTexture": "minecraft:campfire_log_lit",
+        "UnderlayFrames": 4,
+        "Texture": "minecraft:campfire_fire"
+    },
+    "minecraft:soul_campfire": {
+        "Frames": 8,
+        "Framerate": 8,
+        "Loop": true,
+        "IsOverlay": true,
+        "IsWorking": true,
+        "BaseTexture": "minecraft:campfire_log",
+        "UnderlayTexture": "minecraft:soul_campfire_log_lit",
+        "UnderlayFrames": 4,
+        "Texture": "minecraft:soul_campfire_fire"
+    },
+    "minecraft:magma": {
+        "Frames": 3,
+        "Framerate": 2,
+        "Loop": true,
+        "Texture": "minecraft:magma"
+    },
+    "minecraft:prismarine": {
+        "Frames": 4,
+        "Framerate": 1.5,
+        "Loop": true,
+        "Texture": "minecraft:prismarine"
+    },
+    "minecraft:sea_lantern": {
+        "Frames": 5,
+        "Framerate": 1.5,
+        "Loop": true,
+        "Texture": "minecraft:sea_lantern"
+    },
+    "minecraft:lantern": {
+        "Frames": 3,
+        "Framerate": 3,
+        "Loop": true,
+        "Texture": "minecraft:lantern"
+    },
+    "minecraft:soul_lantern": {
+        "Frames": 3,
+        "Framerate": 3,
+        "Loop": true,
+        "Texture": "minecraft:soul_lantern"
+    },
+    "minecraft:copper_lantern": {
+        "Frames": 3,
+        "Framerate": 3,
+        "Loop": true,
+        "Texture": "minecraft:copper_lantern"
+    },
+    "minecraft:exposed_copper_lantern": {
+        "Frames": 3,
+        "Framerate": 3,
+        "Loop": true,
+        "Texture": "minecraft:exposed_copper_lantern"
+    },
+    "minecraft:weathered_copper_lantern": {
+        "Frames": 3,
+        "Framerate": 3,
+        "Loop": true,
+        "Texture": "minecraft:weathered_copper_lantern"
+    },
+    "minecraft:oxidized_copper_lantern": {
+        "Frames": 3,
+        "Framerate": 3,
+        "Loop": true,
+        "Texture": "minecraft:oxidized_copper_lantern"
+    },
+    "minecraft:nether_portal": {
+        "Frames": 32,
+        "Framerate": 4,
+        "Loop": true,
+        "Texture": "minecraft:nether_portal"
+    },
+    "minecraft:kelp": {
+        "Frames": 20,
+        "Framerate": 10,
+        "Loop": true,
+        "Texture": "minecraft:kelp"
+    },
+    "minecraft:kelp_plant": {
+        "Frames": 20,
+        "Framerate": 10,
+        "Loop": true,
+        "Texture": "minecraft:kelp_plant"
+    },
+    "minecraft:seagrass": {
+        "Frames": 18,
+        "Framerate": 10,
+        "Loop": true,
+        "Texture": "minecraft:seagrass"
+    },
+    "minecraft:tall_seagrass": {
+        "Frames": 19,
+        "Framerate": 10,
+        "Loop": true,
+        "Texture": "minecraft:tall_seagrass_bottom"
+    },
+    "minecraft:respawn_anchor": {
+        "Frames": 32,
+        "Framerate": 4,
+        "Loop": true,
+        "Texture": "minecraft:respawn_anchor_top"
+    },
+    "minecraft:sculk": {
+        "Frames": 4,
+        "Framerate": 3,
+        "Loop": true,
+        "Texture": "minecraft:sculk"
+    },
+    "minecraft:sculk_catalyst": {
+        "Frames": 8,
+        "Framerate": 3,
+        "Loop": true,
+        "Texture": "minecraft:sculk_catalyst_side_bloom"
+    },
+    "minecraft:sculk_sensor": {
+        "Frames": 16,
+        "Framerate": 5,
+        "Loop": true,
+        "Texture": "minecraft:sculk_sensor_tendril_active"
+    },
+    "minecraft:sculk_shrieker": {
+        "Frames": 10,
+        "Framerate": 4,
+        "Loop": true,
+        "Texture": "minecraft:sculk_shrieker_inner_top"
+    },
+    "minecraft:sculk_vein": {
+        "Frames": 4,
+        "Framerate": 3,
+        "Loop": true,
+        "Texture": "minecraft:sculk_vein"
+    },
+    "minecraft:crimson_stem": {
+        "Frames": 5,
+        "Framerate": 3,
+        "Loop": true,
+        "Texture": "minecraft:crimson_stem"
+    },
+    "minecraft:warped_stem": {
+        "Frames": 5,
+        "Framerate": 3,
+        "Loop": true,
+        "Texture": "minecraft:warped_stem"
+    },
+    "minecraft:firefly_bush": {
+        "Frames": 10,
+        "Framerate": 5,
+        "Loop": true,
+        "IsOverlay": true,
+        "Pulse": true,
+        "PulseAmount": 0.3,
+        "BaseTexture": "minecraft:firefly_bush",
+        "Texture": "minecraft:firefly_bush_emissive"
+    },
+    "minecraft:stonecutter": {
+        "Frames": 3,
+        "Framerate": 8,
+        "Loop": true,
+        "Texture": "minecraft:stonecutter_saw"
+    }
+}

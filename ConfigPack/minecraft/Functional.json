@@ -1,0 +1,789 @@
+{
+    "minecraft:acacia_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:acacia_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:bamboo_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:bamboo_fence_gate": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:bamboo_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:birch_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:birch_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:cherry_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:cherry_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:copper_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:copper_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:crimson_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:crimson_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:dark_oak_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:dark_oak_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:exposed_copper_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:exposed_copper_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:iron_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:iron_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:jungle_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:jungle_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:mangrove_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:mangrove_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:oak_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:oak_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:oxidized_copper_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:oxidized_copper_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:pale_oak_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:pale_oak_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:poplar_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:poplar_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:spruce_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:spruce_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:warped_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:warped_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:weathered_copper_door": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:weathered_copper_trapdoor": {
+        "OnInteract": "Toggle",
+        "State": {
+            "open": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:black_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:blue_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:brown_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:cyan_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:gray_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:green_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:light_blue_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:light_gray_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:lime_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:magenta_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:orange_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:pink_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:purple_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:red_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:straw_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:white_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:yellow_bed": {
+        "OnInteract": "None",
+        "OnSleep": "None"
+    },
+    "minecraft:barrel": {
+        "OnInteract": "OpenUI"
+    },
+    "minecraft:brewing_stand": {
+        "OnInteract": "OpenUI",
+        "OnTick": "None"
+    },
+    "minecraft:cartography_table": {
+        "OnInteract": "OpenUI"
+    },
+    "minecraft:crafting_table": {
+        "OnInteract": "OpenUI"
+    },
+    "minecraft:enchanting_table": {
+        "OnInteract": "OpenUI"
+    },
+    "minecraft:fletching_table": {
+        "OnInteract": "OpenUI"
+    },
+    "minecraft:grindstone": {
+        "OnInteract": "OpenUI"
+    },
+    "minecraft:loom": {
+        "OnInteract": "OpenUI"
+    },
+    "minecraft:smithing_table": {
+        "OnInteract": "OpenUI"
+    },
+    "minecraft:stonecutter": {
+        "OnInteract": "OpenUI"
+    },
+    "minecraft:chiseled_bookshelf": {
+        "OnInteract": "Consume"
+    },
+    "minecraft:crafter": {
+        "OnRedstoneUpdate": "None"
+    },
+    "minecraft:furnace": {
+        "OnInteract": "OpenUI",
+        "OnTick": "Transform"
+    },
+    "minecraft:smoker": {
+        "OnInteract": "OpenUI",
+        "OnTick": "None"
+    },
+    "minecraft:hopper": {
+        "OnInventoryUpdate": "None"
+    },
+    "minecraft:lectern": {
+        "OnInteract": "OpenUI",
+        "OnRedstoneUpdate": "None"
+    },
+    "minecraft:dispenser": {
+        "OnRedstoneUpdate": "None"
+    },
+    "minecraft:dropper": {
+        "OnRedstoneUpdate": "None"
+    },
+    "minecraft:activator_rail": {
+        "OnRedstoneUpdate": "None"
+    },
+    "minecraft:detector_rail": {
+        "OnEntityCollision": "None",
+        "OnRedstoneUpdate": "None"
+    },
+    "minecraft:powered_rail": {
+        "OnRedstoneUpdate": "None"
+    },
+    "minecraft:comparator": {
+        "OnInteract": "Toggle",
+        "OnRedstoneUpdate": "None",
+        "State": {
+            "mode": [
+                "compare",
+                "subtract"
+            ]
+        }
+    },
+    "minecraft:repeater": {
+        "OnInteract": "Transform",
+        "OnRedstoneUpdate": "None"
+    },
+    "minecraft:daylight_detector": {
+        "OnRedstoneUpdate": "None",
+        "OnInteract": "Toggle",
+        "State": {
+            "inverted": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:lever": {
+        "OnInteract": "Toggle",
+        "State": {
+            "powered": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:note_block": {
+        "OnInteract": "Transform",
+        "OnRedstoneUpdate": "None"
+    },
+    "minecraft:observer": {
+        "OnNeighborUpdate": "None",
+        "OnRedstoneUpdate": "None"
+    },
+    "minecraft:piston": {
+        "OnRedstoneUpdate": "None"
+    },
+    "minecraft:redstone_lamp": {
+        "OnRedstoneUpdate": "None"
+    },
+    "minecraft:redstone_ore": {
+        "OnEntityTouch": "Emit",
+        "OnBreak": "None"
+    },
+    "minecraft:deepslate_redstone_ore": {
+        "OnEntityTouch": "Emit",
+        "OnBreak": "None"
+    },
+    "minecraft:redstone_torch": {
+        "OnNeighborUpdate": "None"
+    },
+    "minecraft:redstone_wire": {
+        "OnNeighborUpdate": "None"
+    },
+    "minecraft:target": {
+        "OnProjectileHit": "Emit"
+    },
+    "minecraft:tnt": {
+        "OnRedstoneUpdate": "None",
+        "OnIgnited": "None"
+    },
+    "minecraft:tripwire": {
+        "OnEntityCollision": "None"
+    },
+    "minecraft:tripwire_hook": {
+        "OnEntityCollision": "None",
+        "OnInteract": "None"
+    },
+    "minecraft:sculk_sensor": {
+        "OnVibration": "Emit"
+    },
+    "minecraft:sculk_shrieker": {
+        "OnVibration": "None"
+    },
+    "minecraft:amethyst_cluster": {
+        "OnRandomTick": "Transform",
+        "OnBreak": "None"
+    },
+    "minecraft:large_amethyst_bud": {
+        "OnRandomTick": "Transform",
+        "OnBreak": "None"
+    },
+    "minecraft:medium_amethyst_bud": {
+        "OnRandomTick": "Transform",
+        "OnBreak": "None"
+    },
+    "minecraft:small_amethyst_bud": {
+        "OnRandomTick": "Transform",
+        "OnBreak": "None"
+    },
+    "minecraft:budding_amethyst": {
+        "OnRandomTick": "Transform"
+    },
+    "minecraft:bamboo": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:beetroots": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:carrots": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:cave_vines": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:cave_vines_plant": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:chorus_flower": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:chorus_plant": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:cocoa": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:kelp": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:kelp_plant": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:melon_stem": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:nether_wart": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:pitcher_crop": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:potatoes": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:pumpkin_stem": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:sugar_cane": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:sweet_berry_bush": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:torchflower_crop": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:wheat": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume",
+        "OnBreak": "None"
+    },
+    "minecraft:big_dripleaf_stem": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume"
+    },
+    "minecraft:small_dripleaf_stem": {
+        "OnRandomTick": "Transform",
+        "OnUseWithItem": "Consume"
+    },
+    "minecraft:cactus_flower": {
+        "OnRandomTick": "Transform",
+        "OnBreak": "None"
+    },
+    "minecraft:bamboo_fence": {
+        "OnEntityCollision": "None",
+        "OnInteract": "None"
+    },
+    "minecraft:bell": {
+        "OnInteract": "Emit"
+    },
+    "minecraft:cake": {
+        "OnInteract": "Consume"
+    },
+    "minecraft:campfire": {
+        "OnUseWithFood": "Consume",
+        "OnUseWithWater": "Consume",
+        "State": {
+            "facing": [
+                "north",
+                "east",
+                "south",
+                "west"
+            ],
+            "lit": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:soul_campfire": {
+        "OnUseWithFood": "Consume",
+        "OnUseWithWater": "Consume",
+        "State": {
+            "facing": [
+                "north",
+                "east",
+                "south",
+                "west"
+            ],
+            "lit": [
+                "false",
+                "true"
+            ]
+        }
+    },
+    "minecraft:cauldron": {
+        "OnUseWithItem": "Consume"
+    },
+    "minecraft:composter": {
+        "OnUseWithItem": "Consume",
+        "OnInteract": "None"
+    },
+    "minecraft:conduit": {
+        "OnNearbyEntity": "None"
+    },
+    "minecraft:dragon_egg": {
+        "OnInteract": "None"
+    },
+    "minecraft:end_portal_frame": {
+        "OnUseWithItem": "Consume",
+        "OnEntityCollision": "None"
+    },
+    "minecraft:farmland": {
+        "OnRandomTick": "None",
+        "OnEntityCollision": "None"
+    },
+    "minecraft:flower_pot": {
+        "OnUseWithItem": "Consume",
+        "OnInteract": "Consume"
+    },
+    "minecraft:frogspawn": {
+        "OnRandomTick": "Transform",
+        "OnEntityCollision": "None"
+    },
+    "minecraft:turtle_egg": {
+        "OnRandomTick": "Transform",
+        "OnEntityCollision": "None"
+    },
+    "minecraft:glow_item_frame": {
+        "OnUseWithItem": "Consume",
+        "OnInteract": "Consume"
+    },
+    "minecraft:item_frame": {
+        "OnUseWithItem": "Consume",
+        "OnInteract": "Consume"
+    },
+    "minecraft:jukebox": {
+        "OnUseWithItem": "Consume",
+        "OnInteract": "Consume"
+    },
+    "minecraft:ladder": {
+        "OnEntityCollision": "None"
+    },
+    "minecraft:scaffolding": {
+        "OnPlace": "None",
+        "OnBreak": "None"
+    },
+    "minecraft:sea_pickle": {
+        "OnUseWithItem": "Consume"
+    },
+    "minecraft:spawner": {
+        "OnEntityNearby": "None"
+    },
+    "minecraft:trial_spawner": {
+        "OnEntityNearby": "None"
+    },
+    "minecraft:vault": {
+        "OnEntityNearby": "None",
+        "OnUseWithItem": "Consume"
+    }
+}

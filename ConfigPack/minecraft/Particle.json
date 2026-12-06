@@ -1,0 +1,457 @@
+{
+    "Particles": {
+        "TorchFlame": {
+            "Texture": "flame",
+            "Behavior": "Flicker",
+            "Width": 0.32,
+            "Height": 0.32,
+            "OffsetX": 0.0,
+            "OffsetY": -0.22,
+            "Count": 1,
+            "Lifetime": 0.65,
+            "Travel": 0.05,
+            "Drift": 0.04,
+            "Spread": 0.02,
+            "Growth": 0.18,
+            "Opacity": 0.7
+        },
+        "SoulFlame": {
+            "Texture": "soul_fire_flame",
+            "Behavior": "Flicker",
+            "Width": 0.32,
+            "Height": 0.32,
+            "OffsetX": 0.0,
+            "OffsetY": -0.22,
+            "Count": 1,
+            "Lifetime": 0.72,
+            "Travel": 0.05,
+            "Drift": 0.05,
+            "Spread": 0.02,
+            "Growth": 0.2,
+            "Opacity": 0.72
+        },
+        "FurnaceSmoke": {
+            "Texture": "generic_7",
+            "Textures": [
+                "generic_0", "generic_1", "generic_2", "generic_3",
+                "generic_4", "generic_5", "generic_6", "generic_7"
+            ],
+            "Behavior": "Rising",
+            "Width": 0.5,
+            "Height": 0.5,
+            "OffsetX": 0.0,
+            "OffsetY": -0.15,
+            "Count": 3,
+            "Lifetime": 2.8,
+            "Travel": 1.05,
+            "Drift": 0.16,
+            "Spread": 0.1,
+            "Growth": 0.9,
+            "Opacity": 0.72
+        },
+        "CampfireSmoke": {
+            "Texture": "big_smoke_0",
+            "Textures": [
+                "big_smoke_0", "big_smoke_1", "big_smoke_2", "big_smoke_3",
+                "big_smoke_4", "big_smoke_5", "big_smoke_6", "big_smoke_7",
+                "big_smoke_8", "big_smoke_9", "big_smoke_10", "big_smoke_11"
+            ],
+            "Behavior": "Rising",
+            "Width": 1.1,
+            "Height": 1.1,
+            "OffsetX": 0.0,
+            "OffsetY": -0.2,
+            "Count": 5,
+            "Lifetime": 3.2,
+            "Travel": 1.35,
+            "Drift": 0.3,
+            "Spread": 0.3,
+            "Growth": 1.0,
+            "Opacity": 0.78
+        },
+        "LavaPop": {
+            "Texture": "lava",
+            "Behavior": "Rising",
+            "Width": 0.2,
+            "Height": 0.2,
+            "OffsetX": 0.0,
+            "OffsetY": 0.0,
+            "Count": 2,
+            "Lifetime": 1.0,
+            "Travel": 0.65,
+            "Drift": 0.08,
+            "Spread": 0.04,
+            "Growth": 0.15,
+            "Opacity": 0.9
+        },
+        "Portal": {
+            "Texture": "generic_0",
+            "Textures": [
+                "generic_0", "generic_1", "generic_2", "generic_3",
+                "generic_4", "generic_5", "generic_6", "generic_7"
+            ],
+            "Behavior": "Orbit",
+            "Width": 0.22,
+            "Height": 0.22,
+            "OffsetX": 0.0,
+            "OffsetY": 0.0,
+            "Count": 3,
+            "Lifetime": 2.8,
+            "Travel": 0.0,
+            "Drift": 0.32,
+            "Spread": 0.08,
+            "Growth": 0.08,
+            "Opacity": 0.78
+        },
+        "EndRodSparkle": {
+            "Texture": "spark_0",
+            "Textures": [
+                "spark_0", "spark_1", "spark_2", "spark_3",
+                "spark_4", "spark_5", "spark_6", "spark_7"
+            ],
+            "Behavior": "Orbit",
+            "Width": 0.16,
+            "Height": 0.16,
+            "OffsetX": 0.0,
+            "OffsetY": 0.0,
+            "Count": 3,
+            "Lifetime": 1.4,
+            "Travel": 0.0,
+            "Drift": 0.28,
+            "Spread": 0.12,
+            "Growth": 0.12,
+            "Opacity": 0.9
+        },
+        "Firefly": {
+            "Texture": "firefly",
+            "Behavior": "Orbit",
+            "Width": 0.28,
+            "Height": 0.28,
+            "OffsetX": 0.0,
+            "OffsetY": -0.1,
+            "Count": 4,
+            "Lifetime": 3.4,
+            "Travel": 0.0,
+            "Drift": 0.42,
+            "Spread": 0.25,
+            "Growth": 0.08,
+            "Opacity": 0.85
+        },
+        "MyceliumSpores": {
+            "Texture": "generic_0",
+            "Textures": [
+                "generic_0", "generic_1", "generic_2", "generic_3",
+                "generic_4", "generic_5", "generic_6", "generic_7"
+            ],
+            "Behavior": "Drifting",
+            "Width": 0.14,
+            "Height": 0.14,
+            "OffsetX": 0.0,
+            "OffsetY": -0.1,
+            "Count": 4,
+            "Lifetime": 4.2,
+            "Travel": 0.25,
+            "Drift": 0.32,
+            "Spread": 0.3,
+            "Growth": 0.15,
+            "Opacity": 0.62
+        },
+        "SporeBlossom": {
+            "Texture": "drip_fall",
+            "Behavior": "Falling",
+            "Width": 0.14,
+            "Height": 0.14,
+            "OffsetX": 0.0,
+            "OffsetY": -0.3,
+            "Count": 3,
+            "Lifetime": 3.0,
+            "Travel": 1.2,
+            "Drift": 0.24,
+            "Spread": 0.22,
+            "Growth": 0.1,
+            "Opacity": 0.65
+        },
+        "FallingLeaf": {
+            "Texture": "leaf_0",
+            "Textures": [
+                "leaf_0", "leaf_1", "leaf_2", "leaf_3", "leaf_4", "leaf_5",
+                "leaf_6", "leaf_7", "leaf_8", "leaf_9", "leaf_10", "leaf_11"
+            ],
+            "Behavior": "Falling",
+            "Width": 0.16,
+            "Height": 0.16,
+            "OffsetX": 0.0,
+            "OffsetY": -0.1,
+            "Count": 3,
+            "Lifetime": 4.2,
+            "Travel": 1.4,
+            "Drift": 0.36,
+            "Spread": 0.28,
+            "Growth": 0.15,
+            "Opacity": 0.72
+        },
+        "CherryLeaf": {
+            "Texture": "cherry_0",
+            "Textures": [
+                "cherry_0", "cherry_1", "cherry_2", "cherry_3", "cherry_4", "cherry_5",
+                "cherry_6", "cherry_7", "cherry_8", "cherry_9", "cherry_10", "cherry_11"
+            ],
+            "Behavior": "Falling",
+            "Width": 0.16,
+            "Height": 0.16,
+            "OffsetX": 0.0,
+            "OffsetY": -0.1,
+            "Count": 3,
+            "Lifetime": 4.0,
+            "Travel": 1.35,
+            "Drift": 0.38,
+            "Spread": 0.28,
+            "Growth": 0.14,
+            "Opacity": 0.72
+        },
+        "PaleOakLeaf": {
+            "Texture": "pale_oak_0",
+            "Textures": [
+                "pale_oak_0", "pale_oak_1", "pale_oak_2", "pale_oak_3", "pale_oak_4", "pale_oak_5",
+                "pale_oak_6", "pale_oak_7", "pale_oak_8", "pale_oak_9", "pale_oak_10", "pale_oak_11"
+            ],
+            "Behavior": "Falling",
+            "Width": 0.16,
+            "Height": 0.16,
+            "OffsetX": 0.0,
+            "OffsetY": -0.1,
+            "Count": 3,
+            "Lifetime": 4.2,
+            "Travel": 1.4,
+            "Drift": 0.34,
+            "Spread": 0.28,
+            "Growth": 0.15,
+            "Opacity": 0.72
+        },
+        "RedPoplarLeaf": {
+            "Texture": "red_poplar_1",
+            "Textures": [
+                "red_poplar_1", "red_poplar_2", "red_poplar_3", "red_poplar_4"
+            ],
+            "Behavior": "Falling",
+            "Width": 0.16,
+            "Height": 0.16,
+            "OffsetX": 0.0,
+            "OffsetY": -0.1,
+            "Count": 3,
+            "Lifetime": 4.0,
+            "Travel": 1.35,
+            "Drift": 0.36,
+            "Spread": 0.28,
+            "Growth": 0.14,
+            "Opacity": 0.72
+        },
+        "OrangePoplarLeaf": {
+            "Texture": "orange_poplar_1",
+            "Textures": [
+                "orange_poplar_1", "orange_poplar_2", "orange_poplar_3", "orange_poplar_4"
+            ],
+            "Behavior": "Falling",
+            "Width": 0.16,
+            "Height": 0.16,
+            "OffsetX": 0.0,
+            "OffsetY": -0.1,
+            "Count": 3,
+            "Lifetime": 4.0,
+            "Travel": 1.35,
+            "Drift": 0.36,
+            "Spread": 0.28,
+            "Growth": 0.14,
+            "Opacity": 0.72
+        },
+        "YellowPoplarLeaf": {
+            "Texture": "yellow_poplar_1",
+            "Textures": [
+                "yellow_poplar_1", "yellow_poplar_2", "yellow_poplar_3", "yellow_poplar_4"
+            ],
+            "Behavior": "Falling",
+            "Width": 0.16,
+            "Height": 0.16,
+            "OffsetX": 0.0,
+            "OffsetY": -0.1,
+            "Count": 3,
+            "Lifetime": 4.0,
+            "Travel": 1.35,
+            "Drift": 0.36,
+            "Spread": 0.28,
+            "Growth": 0.14,
+            "Opacity": 0.72
+        },
+        "Drip": {
+            "Texture": "drip_hang",
+            "Textures": [
+                "drip_hang", "drip_fall", "drip_land"
+            ],
+            "Behavior": "Falling",
+            "Width": 0.1,
+            "Height": 0.18,
+            "OffsetX": 0.0,
+            "OffsetY": -0.32,
+            "Count": 1,
+            "Lifetime": 2.2,
+            "Travel": 0.9,
+            "Drift": 0.02,
+            "Spread": 0.0,
+            "Growth": 0.0,
+            "Opacity": 0.8
+        },
+        "Bubble": {
+            "Texture": "bubble_white",
+            "Textures": [
+                "bubble", "bubble_white"
+            ],
+            "Behavior": "Rising",
+            "Width": 0.2,
+            "Height": 0.2,
+            "OffsetX": 0.0,
+            "OffsetY": 0.0,
+            "Count": 3,
+            "Lifetime": 2.0,
+            "Travel": 1.0,
+            "Drift": 0.12,
+            "Spread": 0.15,
+            "Growth": 0.1,
+            "Opacity": 0.88
+        },
+        "ConduitParticle": {
+            "Texture": "nautilus",
+            "Behavior": "Orbit",
+            "Width": 0.16,
+            "Height": 0.16,
+            "OffsetX": 0.0,
+            "OffsetY": 0.0,
+            "Count": 4,
+            "Lifetime": 3.0,
+            "Travel": 0.0,
+            "Drift": 0.35,
+            "Spread": 0.12,
+            "Growth": 0.05,
+            "Opacity": 0.78
+        },
+        "NoxiousGas": {
+            "Texture": "noxious_gas_01",
+            "Textures": [
+                "noxious_gas_01", "noxious_gas_02", "noxious_gas_03", "noxious_gas_04",
+                "noxious_gas_05", "noxious_gas_06", "noxious_gas_07", "noxious_gas_08"
+            ],
+            "Behavior": "Rising",
+            "Width": 0.4,
+            "Height": 0.4,
+            "OffsetX": 0.0,
+            "OffsetY": 0.0,
+            "Count": 3,
+            "Lifetime": 3.0,
+            "Travel": 1.1,
+            "Drift": 0.28,
+            "Spread": 0.2,
+            "Growth": 0.65,
+            "Opacity": 0.72
+        },
+        "WhiteSmoke": {
+            "Texture": "generic_7",
+            "Textures": [
+                "generic_0", "generic_1", "generic_2", "generic_3",
+                "generic_4", "generic_5", "generic_6", "generic_7"
+            ],
+            "Behavior": "Rising",
+            "Width": 0.4,
+            "Height": 0.4,
+            "OffsetX": 0.0,
+            "OffsetY": -0.15,
+            "Count": 3,
+            "Lifetime": 2.7,
+            "Travel": 1.0,
+            "Drift": 0.2,
+            "Spread": 0.12,
+            "Growth": 0.8,
+            "Opacity": 0.7
+        },
+        "EnchantingGlyph": {
+            "Texture": "glitter_0",
+            "Textures": [
+                "glitter_0", "glitter_1", "glitter_2", "glitter_3",
+                "glitter_4", "glitter_5", "glitter_6", "glitter_7"
+            ],
+            "Behavior": "Orbit",
+            "Width": 0.12,
+            "Height": 0.12,
+            "OffsetX": 0.0,
+            "OffsetY": 0.0,
+            "Count": 3,
+            "Lifetime": 2.5,
+            "Travel": 0.0,
+            "Drift": 0.3,
+            "Spread": 0.1,
+            "Growth": 0.1,
+            "Opacity": 0.8
+        }
+    },
+    "BlockMap": {
+        "minecraft:torch": "TorchFlame",
+        "minecraft:wall_torch": "TorchFlame",
+        "minecraft:fire": "TorchFlame",
+        "minecraft:candle": "TorchFlame",
+        "minecraft:candle_cake": "TorchFlame",
+        "minecraft:soul_torch": "SoulFlame",
+        "minecraft:soul_wall_torch": "SoulFlame",
+        "minecraft:soul_fire": "SoulFlame",
+        "minecraft:furnace": {
+            "ParticleId": "FurnaceSmoke",
+            "IsWorking": true
+        },
+        "minecraft:blast_furnace": {
+            "ParticleId": "FurnaceSmoke",
+            "IsWorking": true
+        },
+        "minecraft:smoker": {
+            "ParticleId": "FurnaceSmoke",
+            "IsWorking": true
+        },
+        "minecraft:campfire": {
+            "ParticleId": "CampfireSmoke",
+            "IsWorking": true
+        },
+        "minecraft:soul_campfire": {
+            "ParticleId": "CampfireSmoke",
+            "IsWorking": true
+        },
+        "minecraft:lava": "LavaPop",
+        "minecraft:nether_portal": "Portal",
+        "minecraft:end_gateway": "Portal",
+        "minecraft:ender_chest": "Portal",
+        "minecraft:respawn_anchor": "Portal",
+        "minecraft:end_rod": "EndRodSparkle",
+        "minecraft:firefly_bush": "Firefly",
+        "minecraft:mycelium": "MyceliumSpores",
+        "minecraft:spore_blossom": "SporeBlossom",
+        "minecraft:oak_leaves": "FallingLeaf",
+        "minecraft:spruce_leaves": "FallingLeaf",
+        "minecraft:birch_leaves": "FallingLeaf",
+        "minecraft:jungle_leaves": "FallingLeaf",
+        "minecraft:acacia_leaves": "FallingLeaf",
+        "minecraft:dark_oak_leaves": "FallingLeaf",
+        "minecraft:mangrove_leaves": "FallingLeaf",
+        "minecraft:cherry_leaves": "CherryLeaf",
+        "minecraft:pale_oak_leaves": "PaleOakLeaf",
+        "minecraft:red_poplar_leaves": "RedPoplarLeaf",
+        "minecraft:orange_poplar_leaves": "OrangePoplarLeaf",
+        "minecraft:yellow_poplar_leaves": "YellowPoplarLeaf",
+        "minecraft:crying_obsidian": "Drip",
+        "minecraft:pointed_dripstone": "Drip",
+        "minecraft:beehive": "Drip",
+        "minecraft:wet_sponge": "Drip",
+        "minecraft:bubble_column": "Bubble",
+        "minecraft:conduit": "ConduitParticle",
+        "minecraft:potent_sulfur": "NoxiousGas",
+        "minecraft:dried_ghast": "WhiteSmoke",
+        "minecraft:enchanting_table": "EnchantingGlyph",
+        "minecraft:vault": "SoulFlame",
+        "minecraft:spawner": "FurnaceSmoke",
+        "minecraft:trial_spawner": "FurnaceSmoke"
+    }
+}
