@@ -1,3 +1,4 @@
+![](https://img.shields.io/badge/LICENCE-GPL_3-green) ![](https://img.shields.io/badge/PROJECT-MC_Desktop-blue) ![](https://img.shields.io/badge/LANGUAGE-C%23%26Python-red) ![](https://img.shields.io/badge/INSPIRATION-Alan_Becker_AVM-purple)
 # MC-Desktop
 一款能让你在桌面上创建2D渲染的微型MC世界的桌面美化工具（_风格类似Alan Becker AVM作品中的平面MC形象_）
 
