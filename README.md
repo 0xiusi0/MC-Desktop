@@ -6,7 +6,7 @@
 
 # 预览：
 
-<img width="947" height="634" alt="屏幕截图 2026-11-30 222923" src="https://github.com/user-attachments/assets/098526a1-fc60-4443-9160-e7cbcce34a0d" />
+<img width="1279" height="770" alt="屏幕截图 2026-12-14 233218" src="https://github.com/user-attachments/assets/fe2db11d-a86f-434c-b5e4-b10edbbd7c7d" />
 
 （这里借鉴了AVM前期的再临建造的小屋，显然还没做好画）
 
