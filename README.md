@@ -11,9 +11,9 @@
 
 # 预览：
 
-<img width="947" height="634" alt="屏幕截图 2026-11-30 222923" src="https://github.com/user-attachments/assets/098526a1-fc60-4443-9160-e7cbcce34a0d" />
+<img width="1196" height="633" alt="屏幕截图 2026-12-19 201148" src="https://github.com/user-attachments/assets/256dd55c-ba42-4154-add7-46736299894f" />
 
-（这里借鉴了AVM前期的再临建造的小屋，显然还没做好画）
+（这里借鉴了AVM前期的再临建造的小屋，使用极致舒服（Soartex Forever）材质包演示）
 
 # 免责声明：
 EN: NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT. This project is a third-party tool and is not affiliated with Mojang Studios or Microsoft. Textures and sounds are not distributed with this software; users must extract them from their own legally owned copy of Minecraft for personal use only.Inspired By Alan Becker
