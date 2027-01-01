@@ -1,5 +1,6 @@
 ![Static Badge](https://img.shields.io/badge/PROJECT-MC%20Desktop-green)
-[![License: GPL3NC-1.0](https://img.shields.io/badge/License-GPL3NC--1.0-red.svg)](LICENSE)  ![Static Badge](https://img.shields.io/badge/INSPIRATION-Alan_Becker_AVM-purple) ![Static Badge](https://img.shields.io/badge/LANGUAGE-C%23-pink)
+[![License: GPL3NC-1.0](https://img.shields.io/badge/License-GPL3NC--1.0-red.svg)](LICENSE)  ![Static Badge](https://img.shields.io/badge/INSPIRATION-Alan_Becker_AVM-purple) ![Static Badge](https://img.shields.io/badge/LANGUAGE-C%23-pink) ![Static Badge](https://img.shields.io/badge/BY-Theseus_Xiusi-blue)
+
 
 
 
